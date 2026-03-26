@@ -1,0 +1,63 @@
+Resolved 51 packages in 2ms
+Audited 50 packages in 24ms
+[li, walkers=100] Li: network=psiformer, optimizer=kfac, states=10, compile + 3 warmup steps + 10 measured steps
+[li, walkers=100] mean=0.089320s median=0.089275s min=0.089139s max=0.089975s
+[be, walkers=100] Be: network=psiformer, optimizer=kfac, states=10, compile + 3 warmup steps + 10 measured steps
+[be, walkers=100] mean=0.093162s median=0.093147s min=0.093027s max=0.093332s
+[be, walkers=4000] Be: network=psiformer, optimizer=kfac, states=10, compile + 3 warmup steps + 10 measured steps
+[be, walkers=4000] mean=0.715027s median=0.715156s min=0.713491s max=0.715523s
+[be1, walkers=100] Be: network=psiformer, optimizer=kfac, states=1, compile + 3 warmup steps + 10 measured steps
+[be1, walkers=100] mean=0.022146s median=0.022344s min=0.021479s max=0.022754s
+[be2, walkers=100] Be (2 states): network=psiformer, optimizer=kfac, states=2, compile + 3 warmup steps + 10 measured steps
+[be2, walkers=100] mean=0.027553s median=0.027196s min=0.026508s max=0.028826s
+[be2, walkers=4000] Be (2 states): network=psiformer, optimizer=kfac, states=2, compile + 3 warmup steps + 10 measured steps
+[be2, walkers=4000] mean=0.068708s median=0.068725s min=0.068607s max=0.068766s
+[b, walkers=100] B: network=psiformer, optimizer=kfac, states=10, compile + 3 warmup steps + 10 measured steps
+[b, walkers=100] mean=0.102245s median=0.102325s min=0.101713s max=0.103327s
+[c, walkers=100] C: network=psiformer, optimizer=kfac, states=10, compile + 3 warmup steps + 10 measured steps
+[c, walkers=100] mean=0.113300s median=0.113091s min=0.112732s max=0.114454s
+[n, walkers=100] N: network=psiformer, optimizer=kfac, states=10, compile + 3 warmup steps + 10 measured steps
+[n, walkers=100] mean=0.124429s median=0.124416s min=0.124366s max=0.124525s
+[o, walkers=100] O: network=psiformer, optimizer=kfac, states=10, compile + 3 warmup steps + 10 measured steps
+[o, walkers=100] mean=0.125710s median=0.125687s min=0.125529s max=0.126050s
+[f, walkers=100] F: network=psiformer, optimizer=kfac, states=10, compile + 3 warmup steps + 10 measured steps
+[f, walkers=100] mean=0.145787s median=0.145666s min=0.145558s max=0.146366s
+[ne, walkers=100] Ne: network=psiformer, optimizer=kfac, states=10, compile + 3 warmup steps + 10 measured steps
+[ne, walkers=100] mean=0.157597s median=0.157432s min=0.157294s max=0.158826s
+[be33, walkers=100] Be (33 states): network=psiformer, optimizer=kfac, states=33, compile + 3 warmup steps + 10 measured steps
+[be33, walkers=100] mean=0.646532s median=0.646586s min=0.645613s max=0.647438s
+[be33, walkers=4000] Be (33 states): network=psiformer, optimizer=kfac, states=33, compile + 3 warmup steps + 10 measured steps
+[be33, walkers=4000] mean=8.116057s median=8.116453s min=8.108806s max=8.125375s
+[bh, walkers=100] BH: network=psiformer, optimizer=kfac, states=5, compile + 3 warmup steps + 10 measured steps
+[bh, walkers=100] mean=0.051338s median=0.050384s min=0.050274s max=0.055183s
+[hcl, walkers=100] HCl: network=psiformer, optimizer=kfac, states=5, compile + 3 warmup steps + 10 measured steps
+[hcl, walkers=100] mean=0.053793s median=0.053156s min=0.053077s max=0.055388s
+[h2o, walkers=100] H2O: network=psiformer, optimizer=kfac, states=5, compile + 3 warmup steps + 10 measured steps
+[h2o, walkers=100] mean=0.063063s median=0.062629s min=0.062551s max=0.065493s
+[h2s, walkers=100] H2S: network=psiformer, optimizer=kfac, states=5, compile + 3 warmup steps + 10 measured steps
+[h2s, walkers=100] mean=0.053528s median=0.053387s min=0.053346s max=0.054787s
+[bf, walkers=100] BF: network=psiformer, optimizer=kfac, states=5, compile + 3 warmup steps + 10 measured steps
+[bf, walkers=100] mean=0.079338s median=0.079326s min=0.078710s max=0.080454s
+[co, walkers=100] CO: network=psiformer, optimizer=kfac, states=5, compile + 3 warmup steps + 10 measured steps
+[co, walkers=100] mean=0.079341s median=0.079145s min=0.078903s max=0.080244s
+[c2h4, walkers=100] C2H4: network=psiformer, optimizer=kfac, states=5, compile + 3 warmup steps + 10 measured steps
+[c2h4, walkers=100] mean=0.088473s median=0.088247s min=0.087828s max=0.090070s
+[ch2o, walkers=100] CH2O: network=psiformer, optimizer=kfac, states=5, compile + 3 warmup steps + 10 measured steps
+[ch2o, walkers=100] mean=0.088462s median=0.088181s min=0.087949s max=0.089467s
+[ch2s, walkers=100] CH2S: network=psiformer, optimizer=kfac, states=5, compile + 3 warmup steps + 10 measured steps
+[ch2s, walkers=100] mean=0.080562s median=0.080463s min=0.080363s max=0.081535s
+[nho, walkers=100] HNO: network=psiformer, optimizer=kfac, states=5, compile + 3 warmup steps + 10 measured steps
+[nho, walkers=100] mean=0.087435s median=0.087382s min=0.087288s max=0.087928s
+[hcf, walkers=100] HCF: network=psiformer, optimizer=kfac, states=5, compile + 3 warmup steps + 10 measured steps
+[hcf, walkers=100] mean=0.087654s median=0.087569s min=0.087404s max=0.088301s
+[h2csi, walkers=100] H2CSi: network=psiformer, optimizer=kfac, states=5, compile + 3 warmup steps + 10 measured steps
+[h2csi, walkers=100] mean=0.069203s median=0.068928s min=0.068883s max=0.071638s
+[c2, walkers=100] C2 (R=1.8807 bohr, 12 states): network=psiformer, optimizer=kfac, states=12, compile + 3 warmup steps + 10 measured steps
+[c2, walkers=100] mean=0.246100s median=0.245815s min=0.245743s max=0.247129s
+[c2, walkers=1000] C2 (R=1.8807 bohr, 12 states): network=psiformer, optimizer=kfac, states=12, compile + 3 warmup steps + 10 measured steps
+[c2, walkers=1000] mean=1.583609s median=1.582845s min=1.581761s max=1.586318s
+[ethylene, walkers=100] Ethylene (torsion 0 deg): network=psiformer, optimizer=kfac, states=2, compile + 3 warmup steps + 10 measured steps
+[ethylene, walkers=100] mean=0.038455s median=0.037867s min=0.037833s max=0.041091s
+[ethylene, walkers=1000] Ethylene (torsion 0 deg): network=psiformer, optimizer=kfac, states=2, compile + 3 warmup steps + 10 measured steps
+[ethylene, walkers=1000] mean=0.134059s median=0.134170s min=0.133614s max=0.134347s
+Wrote 30 rows to benchmark_outputs/vmc_step_times_9135875.csv

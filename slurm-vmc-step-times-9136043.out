@@ -1,0 +1,7 @@
+Resolved 51 packages in 6ms
+Audited 50 packages in 21ms
+[c2, walkers=100] C2 (R=1.8807 bohr, 12 states): network=psiformer, optimizer=adam, states=12, compile + 3 warmup steps + 10 measured steps
+[c2, walkers=100] mean=0.636294s median=0.636227s min=0.636100s max=0.636686s
+[c2, walkers=1000] C2 (R=1.8807 bohr, 12 states): network=psiformer, optimizer=adam, states=12, compile + 3 warmup steps + 10 measured steps
+[c2, walkers=1000] mean=5.839888s median=5.839623s min=5.838143s max=5.842449s
+Wrote 2 rows to benchmark_outputs/vmc_step_times_9136043.csv

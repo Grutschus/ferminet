@@ -1,0 +1,6 @@
+2026-03-25_10:38:14.578824 | ✏️ | Cluster: "" command="sinfo --json" returned "0" | slurm_viewer.data.slurm_communication:slurm_communication.py:run_command[173]
+2026-03-25_10:38:14.586955 | ✏️ | Cluster: "" command="scontrol --json show nodes" returned "0" | slurm_viewer.data.slurm_communication:slurm_communication.py:run_command[173]
+2026-03-25_10:38:15.466191 | ✏️ | Cluster: "" command="squeue  --json" returned "0" | slurm_viewer.data.slurm_communication:slurm_communication.py:run_command[173]
+2026-03-25_10:38:18.659857 | ✏️ | Cluster: "" command="sinfo --format=%R --noheader" returned "0" | slurm_viewer.data.slurm_communication:slurm_communication.py:run_command[173]
+2026-03-25_10:38:23.266477 | ✏️ | Cluster: "" command="squeue --partition gpu-a100,gpu-a100:shared:mig,gpu-a100:shared,gpu-a100:test --json" returned "0" | slurm_viewer.data.slurm_communication:slurm_communication.py:run_command[173]
+2026-03-25_10:38:23.317619 | ✏️ | Cluster: "" command="scontrol --json show nodes" returned "0" | slurm_viewer.data.slurm_communication:slurm_communication.py:run_command[173]
